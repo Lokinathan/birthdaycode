@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sister</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+h1 {
+    font-size: 50px;
+    animation: glow 1.5s infinite alternate;
+}
+
+p {
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    background: white;
+    color: #ff4b5c;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+button:hover {
+    background: #ffe0e6;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px white, 0 0 20px pink;
+    }
+    to {
+        text-shadow: 0 0 20px yellow, 0 0 30px orange;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎂 Happy Birthday Sister 🎉</h1>
+    <p>Dear Sister, you are the sweetest gift in my life 💖</p>
+    <p>May your day be filled with love, joy, and happiness 🌸</p>
+    <button onclick="showWish()">Click for Surprise</button>
+</div>
+
+<script>
+function showWish() {
+    alert("Happy Birthday My Lovely Sister 💕 Stay Blessed Always 🎂🎉");
+}
+</script>
+
+</body>
+</html>
